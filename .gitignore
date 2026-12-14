@@ -1,0 +1,9 @@
+vector_add
+matmul
+reduction
+*.exe
+*.o
+*.obj
+*.exp
+*.lib
+__pycache__/
